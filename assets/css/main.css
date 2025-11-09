@@ -1057,6 +1057,164 @@ section,
   opacity: 1;
   bottom: 20px;
 }
+/*--------------------------------------------------------------
+# Portfolio Section - Custom styles for the screenshot look
+--------------------------------------------------------------*/
+
+.portfolio .section-title {
+  padding-bottom: 30px; /* Adjust padding below title for a tighter look */
+}
+
+.portfolio .section-title p {
+  font-size: 1.1rem; /* Slightly larger description text */
+  color: var(--default-color); /* Ensure text color matches */
+  margin-top: 10px;
+}
+
+.portfolio .portfolio-item {
+  margin-bottom: 30px; /* Add space between project cards */
+}
+
+.portfolio .portfolio-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px; /* Rounded corners for the cards */
+  background: var(--surface-color); /* Background for the card */
+  box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  height: 100%; /* Ensure consistent height for cards in a row */
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio .portfolio-wrap img {
+  width: 100%;
+  height: auto; /* Maintain aspect ratio */
+  display: block;
+  border-radius: 10px 10px 0 0; /* Rounded top corners for image */
+  object-fit: cover;
+}
+
+.portfolio .portfolio-item .portfolio-info {
+  opacity: 1; /* Always visible as per screenshot */
+  position: static; /* No absolute positioning or hover effect for main info */
+  background: var(--surface-color); /* White background for text area */
+  padding: 20px;
+  text-align: left;
+  transition: none; /* Remove hover transition */
+  border-radius: 0 0 10px 10px; /* Rounded bottom corners for info area */
+  flex-grow: 1; /* Allow info section to take available height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Push description up, links down */
+}
+
+.portfolio .portfolio-item .portfolio-info h4 {
+  font-size: 1.3rem; /* Larger, bolder title */
+  font-weight: 700;
+  color: var(--heading-color);
+  margin-bottom: 10px;
+  padding-right: 0; /* Remove padding */
+}
+
+.portfolio .portfolio-item .portfolio-info p {
+  font-size: 0.95rem; /* Slightly larger description */
+  color: var(--default-color); /* Darker text for readability */
+  margin-bottom: 15px; /* Space before buttons */
+  padding-right: 0; /* Remove padding */
+  flex-grow: 1; /* Allow description to take available height */
+}
+
+.portfolio .portfolio-item .portfolio-info .preview-link,
+.portfolio .portfolio .portfolio-item .portfolio-info .details-link {
+  position: static; /* Remove absolute positioning */
+  font-size: 1.2rem; /* Adjust icon size */
+  color: var(--accent-color); /* Use accent color for icons */
+  margin-right: 15px; /* Space between icons */
+  padding: 8px 12px;
+  border: 1px solid var(--accent-color);
+  border-radius: 5px;
+  line-height: 1;
+  transition: 0.3s;
+  display: inline-flex; /* Allow buttons to sit side-by-side */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Style for the 'View Project' link to match the screenshot's buttons */
+.portfolio .portfolio-item .portfolio-info .details-link {
+    background-color: var(--accent-color); /* Blue background */
+    color: var(--contrast-color); /* White text */
+    border: 1px solid var(--accent-color);
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    line-height: 1;
+    display: inline-block;
+    margin-right: 10px;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.portfolio .portfolio-item .portfolio-info .details-link i {
+    display: none; /* Hide the icon, as per screenshot */
+}
+
+.portfolio .portfolio-item .portfolio-info .details-link:hover {
+    background-color: color-mix(in srgb, var(--accent-color), transparent 20%);
+    color: var(--contrast-color);
+}
+
+
+/* Adjust the preview link to be a simple '+' button if desired */
+.portfolio .portfolio-item .portfolio-info .preview-link {
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    padding: 8px 12px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    line-height: 1;
+    display: inline-block;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.portfolio .portfolio-item .portfolio-info .preview-link i {
+    margin-right: 0; /* No margin for single icon */
+}
+
+.portfolio .portfolio-item .portfolio-info .preview-link:hover {
+    background-color: var(--accent-color);
+    color: var(--contrast-color);
+}
+
+/* Ensure images fit well within the card and don't overflow */
+.portfolio .portfolio-wrap .img-fluid {
+  max-width: 100%;
+  height: auto;
+}
+
+/* No hover effect for the info area as per screenshot */
+.portfolio .portfolio-item:hover .portfolio-info {
+  opacity: 1;
+  bottom: 0; /* Remove the bottom animation */
+}
+
+/* Styles for the button group if you want them together */
+.portfolio .portfolio-info .portfolio-links {
+  margin-top: auto; /* Push links to the bottom */
+}
+
+/* Adjust the filters to remove them if not needed or style them differently */
+.portfolio .portfolio-filters {
+    display: none; /* Hide the filter buttons if not used, as per screenshot */
+}
+
+
+/* Make sure the main section has appropriate background */
+.portfolio.section {
+  background-color: var(--background-color); /* Or a specific dark color if needed */
+}
 
 /*--------------------------------------------------------------
 # Pricing Section
@@ -1626,4 +1784,115 @@ section,
 --------------------------------------------------------------*/
 .starter-section {
   /* Add your styles here */
+}
+/*--------------------------------------------------------------
+# Portfolio Section - Custom styles for the screenshot look
+--------------------------------------------------------------*/
+.portfolio.section {
+  background-color: #f8f8f8; /* A light background color to match the screenshot */
+}
+
+.portfolio .section-title {
+  text-align: left; /* Align title and description to the left */
+  padding-bottom: 30px;
+}
+
+.portfolio .section-title h2 {
+  font-size: 38px; /* Larger title */
+  font-weight: 700;
+  margin-bottom: 10px;
+  padding-bottom: 0; /* Remove underline padding */
+}
+
+.portfolio .section-title h2:after {
+  display: none; /* Remove the underline */
+}
+
+.portfolio .section-title p {
+  font-size: 1.1rem;
+  color: #555555; /* Darker text for readability */
+  margin-top: 10px;
+}
+
+.portfolio .portfolio-item {
+  margin-bottom: 30px;
+}
+
+.portfolio .portfolio-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #ffffff; /* White background for the card */
+  box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.1);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.portfolio .portfolio-wrap img {
+  width: 100%;
+  height: 200px; /* Fixed height for the image to maintain consistency */
+  object-fit: cover; /* Ensure image covers the area, cropping if necessary */
+  display: block;
+  border-radius: 10px 10px 0 0;
+}
+
+.portfolio .portfolio-item .portfolio-info {
+  opacity: 1;
+  position: static;
+  background: #ffffff;
+  padding: 20px;
+  text-align: left;
+  transition: none;
+  border-radius: 0 0 10px 10px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.portfolio .portfolio-item .portfolio-info h4 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #333333; /* Darker title text */
+  margin-bottom: 10px;
+  padding-right: 0;
+}
+
+.portfolio .portfolio-item .portfolio-info p {
+  font-size: 0.95rem;
+  color: #666666; /* Darker description text */
+  margin-bottom: 15px;
+  padding-right: 0;
+  flex-grow: 1;
+}
+
+.portfolio .portfolio-info .portfolio-links {
+    margin-top: auto; /* Pushes the buttons to the bottom */
+    text-align: right; /* Aligns the button to the right, as in the screenshot */
+}
+
+/* Style for the 'View Project' link */
+.portfolio .portfolio-item .portfolio-info .details-link {
+    background-color: #007bff; /* Bootstrap primary blue, adjust if your accent color is different */
+    color: #ffffff;
+    border: 1px solid #007bff;
+    padding: 10px 20px; /* Adjust padding for button size */
+    border-radius: 5px;
+    font-size: 0.9rem;
+    line-height: 1;
+    display: inline-block;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.portfolio .portfolio-item .portfolio-info .details-link:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+    border-color: #0056b3;
+    color: #ffffff;
+}
+
+/* Hide the filter buttons as they are not in the screenshot */
+.portfolio .portfolio-filters {
+    display: none;
 }
